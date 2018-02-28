@@ -81,3 +81,10 @@
  git branch -v					;브랜치마다 마지막 커밋 메세지를 보여준다.
  git branch --merged				;이미 branch한 목록을 확인한다.
  git branch --no-merged				;현재 checkout 한 브랜치에 merge하지 않은 브랜치를 확인한다.
+
+
+==== GUI ====
+git gui						;on Windows
+
+
+
