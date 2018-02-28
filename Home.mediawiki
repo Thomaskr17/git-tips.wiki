@@ -84,7 +84,7 @@
 
 
 ==== GUI ====
-git gui						;on Windows
+ git gui					;on Windows
 
 
 
